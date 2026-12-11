@@ -54,12 +54,17 @@ public abstract class AbstractCalendar<C extends ICalendar<C>>
         int m = date.getMonth();
         int d = date.getDay();
         int inc = numDays;
-        while (inc > monthLength(y, m) - d) {
-            inc -= (monthLength(y, m) - d + 1);
+        /* One monthLength per month stepped over, not two. For the Hebrew
+           calendar each Cheshvan or Kislev costs two molad computations, so
+           asking twice for the same month doubled the price of the walk. */
+        int ml = monthLength(y, m);
+        while (inc > ml - d) {
+            inc -= (ml - d + 1);
             d = 1;
             final int[] nextYearMonth = nextYearMonth(y, m);
             y = nextYearMonth[0];
             m = nextYearMonth[1];
+            ml = monthLength(y, m);
         }
 
         d += inc;
