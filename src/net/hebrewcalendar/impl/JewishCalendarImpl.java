@@ -104,7 +104,7 @@ public class JewishCalendarImpl
 
     /**
      * @param year year
-     * @param month month number (see {@link net.hebrewcalendar.JewishMonth} for Hebrew month numberings).
+     * @param month month number (see {@link JewishMonth} for Hebrew month numberings).
      * @return length of Jewish month, 29 or 30 days.
      */
     @Override

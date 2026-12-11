@@ -6,8 +6,17 @@
 
     <groupId>net.hebrewcalendar</groupId>
     <artifactId>hebrewcalendar</artifactId>
-    <version>2.1.1</version>
+    <version>2.1.2</version>
     <packaging>jar</packaging>
+
+    <properties>
+        <!-- Stated explicitly so the build does not depend on the platform's
+             default encoding. The generated data carries Hebrew, Russian and
+             French text, so a machine defaulting to anything but UTF-8 would
+             otherwise mangle the published artifacts. -->
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
+    </properties>
 
     <name>Hebrew Calendar</name>
     <description>Jewish calendar computations: date conversion, festivals and fasts, zmanim,

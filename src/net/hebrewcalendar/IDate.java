@@ -15,7 +15,7 @@ public interface IDate<C extends ICalendar<C>>
     int getYear();
 
     /**
-     * @return the month. For Hebrew month numbering, see {@link net.hebrewcalendar.JewishMonth}.
+     * @return the month. For Hebrew month numbering, see {@link net.hebrewcalendar.data.JewishMonth JewishMonth}.
      */
     int getMonth();
 

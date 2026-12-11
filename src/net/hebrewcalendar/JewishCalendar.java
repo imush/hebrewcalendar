@@ -46,7 +46,7 @@ public interface JewishCalendar
      * Convert to civil time by adding 18 hours (6 pm offset) to the hour component.
      *
      * @param year  Hebrew year
-     * @param month Hebrew month number (see {@link JewishMonth})
+     * @param month Hebrew month number (see {@link net.hebrewcalendar.data.JewishMonth JewishMonth})
      * @return the molad time as an {@link JewishMoment}
      */
     JewishMoment moladOfMonth(int year, int month);
